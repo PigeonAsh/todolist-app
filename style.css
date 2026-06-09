@@ -1,0 +1,53 @@
+body {
+  background-color: grey;
+  font-family: sans-serif;
+}
+
+.utama {
+  background-color: white;
+  border-radius: 2%;
+  width: 600px;
+  margin: 0 auto;
+  margin-top: 50px;
+  padding: 50px;
+}
+
+input {
+  padding: 5px;
+  border: 2px solid black;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #303841;
+  color: white;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  margin: 5px;
+}
+
+.high {
+  background-color: red;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 10px;
+}
+
+.medium {
+  background-color: gold;
+  color: black;
+  padding: 3px 8px;
+  border-radius: 10px;
+}
+
+.low {
+  background-color: green;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 10px;
+}
